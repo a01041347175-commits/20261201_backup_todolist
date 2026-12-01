@@ -1,0 +1,14 @@
+section {
+	
+}
+
+section div.section_wrap {
+	width: 1000px;
+	margin: 0 auto;
+	text-align: center;
+}
+
+section div.section_wrap p.guide {
+	margin: 20px 0;
+	line-height: 1.8em;
+}

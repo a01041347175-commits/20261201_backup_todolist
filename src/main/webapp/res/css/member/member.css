@@ -1,0 +1,28 @@
+section {
+	
+}
+
+section div.section_wrap {
+	width: 1000px;
+	margin: 0 auto;
+	text-align: center;
+}
+
+section div.section_wrap h1 {
+	margin-bottom: 20px;
+}
+
+section div.section_wrap p.guide {
+	margin: 10px 0;
+	line-height: 1.8em;
+}
+
+section div.section_wrap input.readonly_input {
+	background-color: rgba(200, 200, 200, .3);
+}
+
+/* 결과 화면의 링크 버튼 */
+section div.section_wrap a.basic_button {
+	display: inline-block;
+	margin-top: 10px;
+}

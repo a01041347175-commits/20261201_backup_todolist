@@ -1,0 +1,117 @@
+section {
+
+}
+
+section div.section_wrap {
+	width: 1000px;
+	margin: 0 auto;
+	text-align: center;
+}
+
+section div.section_wrap h1 {
+	margin-bottom: 20px;
+}
+
+section div.section_wrap h3 {
+	margin: 20px 0 10px;
+}
+
+/* 링크로 쓰는 버튼 */
+section div.section_wrap a.basic_button {
+	display: inline-block;
+	width: auto;
+	padding: 7px 15px;
+}
+
+/* 비어 있을 때 안내 */
+section div.section_wrap p.empty {
+	margin: 20px 0;
+	color: #888;
+}
+
+/* 목록 표 */
+section div.section_wrap table.list {
+	width: 800px;
+	margin: 10px auto;
+	border-collapse: collapse;
+}
+
+section div.section_wrap table.list th,
+section div.section_wrap table.list td {
+	padding: 8px;
+	border: 1px solid #dadada;
+}
+
+section div.section_wrap table.list th {
+	background-color: rgba(200, 200, 200, .2);
+}
+
+/* 수정 / 삭제 작은 버튼 */
+section div.section_wrap .small_button {
+	display: inline-block;
+	padding: 2px 8px;
+	margin: 0 2px;
+	font-size: .85em;
+	color: #242424;
+	background-color: #fff;
+	border: 1px solid #dadada;
+	border-radius: 3px;
+	cursor: pointer;
+}
+
+section div.section_wrap .small_button:hover {
+	text-decoration: none;
+	background-color: rgba(0, 0, 255, .1);
+}
+
+/* 표 "관리" 칸 : [수정] [삭제] 한 줄 */
+section div.section_wrap td.manage {
+	white-space: nowrap;
+}
+
+section div.section_wrap td.manage form {
+	display: inline;
+}
+
+/* 할 일 한 줄 */
+section div.section_wrap div.todo_item {
+	width: 500px;
+	margin: 0 auto;
+	padding: 8px 0;
+	text-align: left;
+	border-bottom: 1px dashed #dadada;
+	overflow: hidden;
+}
+
+section div.section_wrap div.todo_item form {
+	display: inline;
+}
+
+/* 완료한 할 일 : 빨간 가로줄 */
+section div.section_wrap div.todo_item span.done {
+	color: #aaa;
+	text-decoration: line-through;
+	text-decoration-color: red;
+	text-decoration-thickness: 2px;
+}
+
+/* [수정] [삭제] 는 오른쪽에 작게 */
+section div.section_wrap div.todo_item div.item_button {
+	float: right;
+}
+
+/* 수정 중인 줄의 입력칸 */
+section div.section_wrap div.todo_item input.edit_input {
+	width: 330px;
+	padding: 3px 5px;
+	outline: none;
+	border: 1px solid #dadada;
+	border-radius: 3px;
+}
+
+/* 완료 / 미완료 개수 */
+section div.section_wrap p.todo_count {
+	width: 500px;
+	margin: 15px auto 0;
+	color: #888;
+}
